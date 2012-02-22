@@ -1,5 +1,4 @@
 # 運営方法
 
-[[報告者|Reporter]]
-
-[[vim-jpメンバ|Member]]
+* [[報告者|Reporter]]
+* [[vim-jpメンバ|Member]]
