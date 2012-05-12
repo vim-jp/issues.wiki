@@ -20,7 +20,7 @@ Issueを閉じる場合は必ず以下の xlose/* なラベルをセットして
 
 ### todolisted: todoリストに入った。
 
-- タイミング：最新ソース(hg pull; hg update)のtodoリスト(runtime/doc/todo.txt)に項目が追加された。
+- タイミング：最新ソース(hg pull --update)のtodoリスト(runtime/doc/todo.txt)に項目が追加された。
 - アクション：該当部分のテキストを Issueのコメントに貼りつけて「Close & comment」押下。<br>
               (コメント例)
 
