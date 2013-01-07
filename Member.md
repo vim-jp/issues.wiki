@@ -11,21 +11,21 @@ Issueを閉じる場合は必ず以下の xlose/* なラベルをセットして
 
 ### fixed: 修正された。
 
-- タイミング：Issueを解決するpatchがBram氏から vim_dev に投稿された。(件名：Patch X.X.XXX)
-- アクション：[投稿のリンク](https://lh4.googleusercontent.com/-BZn8Rej6bOw/T0XrYvpUF0I/AAAAAAAABMM/BpO7wtKMb5M/s861/vim_dev_link.png)を Issueのコメントに貼りつけて「Close & comment」押下。<br>
-              (コメント例)
+-   タイミング：Issueを解決するpatchがBram氏から vim_dev に投稿された。(件名：Patch X.X.XXX)
+-   アクション：[投稿のリンク](https://lh4.googleusercontent.com/-BZn8Rej6bOw/T0XrYvpUF0I/AAAAAAAABMM/BpO7wtKMb5M/s861/vim_dev_link.png)を Issueのコメントに貼りつけて「Close & comment」押下。<br />
+    (コメント例)
 
-              Patch 7.3.456
-              https://groups.google.com/d/topic/vim_dev/Jk_bKgEZ4wA/discussion
+        Patch 7.3.456
+        https://groups.google.com/d/topic/vim_dev/Jk_bKgEZ4wA/discussion
 
 ### todolisted: todoリストに入った。
 
-- タイミング：最新ソース(hg pull --update)のtodoリスト(runtime/doc/todo.txt)に項目が追加された。
-- アクション：該当部分のテキストを Issueのコメントに貼りつけて「Close & comment」押下。<br>
-              (コメント例)
+-   タイミング：最新ソース(hg pull --update)のtodoリスト(runtime/doc/todo.txt)に項目が追加された。
+-   アクション：該当部分のテキストを Issueのコメントに貼りつけて「Close & comment」押下。<br>
+        (コメント例)
 
-              todoリスト入り。
-              > Patch for improved ":qa" behavior. (Hoge Hoga, 2012 Feb 18)
+        todoリスト入り。
+        > Patch for improved ":qa" behavior. (Hoge Hoga, 2012 Feb 18)
 
 ### wontfix: 修正しない。前向きな理由
 
