@@ -13,7 +13,7 @@ Issueを閉じる場合は必ず以下の xlose/* なラベルをセットして
 
 -   タイミング：Issueを解決するpatchがBram氏から vim_dev に投稿された。(件名：Patch X.X.XXX)
 -   アクション：[投稿のリンク](https://lh4.googleusercontent.com/-BZn8Rej6bOw/T0XrYvpUF0I/AAAAAAAABMM/BpO7wtKMb5M/s861/vim_dev_link.png)を Issueのコメントに貼りつけて「Close & comment」押下。<br />
-    (コメント例)
+        (コメント例)
 
         Patch 7.3.456
         https://groups.google.com/d/topic/vim_dev/Jk_bKgEZ4wA/discussion
@@ -31,25 +31,25 @@ Issueを閉じる場合は必ず以下の xlose/* なラベルをセットして
 
 - タイミング：vim-jp内で検討の結果、Vim本体(doc含む)の修正をおこなわないことになった。
 - アクション：修正しない理由を Issueのコメントに書いて「Close & comment」押下。※Issue登録者クローズ可<br>
-              (コメント例)
+        (コメント例)
 
-              Vim scriptで対応可能なのでcloseしますね。
+        Vim scriptで対応可能なのでcloseしますね。
 
 ### worksforme: 報告者の勘違いなどで登録された。
 
 - タイミング：( ﾟдﾟ)ﾊｯ!と気付いた時。
 - アクション：勘違い等の理由を Issueのコメントに書いて「Close & comment」押下。※Issue登録者クローズ可<br>
-              (コメント例)
+        (コメント例)
 
-              自分のVim scriptコードが間違えてました。すいません。
+        自分のVim scriptコードが間違えてました。すいません。
 
 ### duplicated: 既存Issueと内容が被っていた。
 
 - タイミング：( ﾟдﾟ)ﾊｯ!と気付いた時。
 - アクション：重複Issueの番号を Issueのコメントに書いて「Close & comment」押下。※Issue登録者クローズ可<br>
-              (コメント例)
+        (コメント例)
 
-              #123 と重複してたので閉じます。
+        #123 と重複してたので閉じます。
 
 ### invalid: 無効。何かあったらさらうことになる。
 
