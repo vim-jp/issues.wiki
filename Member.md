@@ -15,7 +15,7 @@ Issueを閉じる場合は必ず以下の xlose/* なラベルをセットして
 -   アクション：[投稿のリンク](https://lh4.googleusercontent.com/-BZn8Rej6bOw/T0XrYvpUF0I/AAAAAAAABMM/BpO7wtKMb5M/s861/vim_dev_link.png)を Issueのコメントに貼りつけて「Close & comment」押下。<br />
         (コメント例)
 
-        Patch 7.3.456
+        Patch 7.3.456 で修正されました。
         https://groups.google.com/d/topic/vim_dev/Jk_bKgEZ4wA/discussion
 
 ### todolisted: todoリストに入った。
