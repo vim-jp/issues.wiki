@@ -41,7 +41,15 @@ Issueを閉じる場合は必ず以下の xlose/* なラベルをセットして
 - アクション：勘違い等の理由を Issueのコメントに書いて「Close & comment」押下。※Issue登録者クローズ可<br>
         (コメント例)
 
-        自分のVim scriptコードが間違えてました。すいません。
+        自分の勘違いでした。すいません。
+
+### pluginproblem: Vim本体ではなくplugin(Vim script)側の問題だった。
+
+- タイミング：plugin側の問題だと気付いた時。
+- アクション：plugin名を Issueのコメントに書いて「Close & comment」押下。※Issue登録者クローズ可<br>
+        (コメント例)
+
+        Neoなんちゃらの不具合でした。失礼しました。
 
 ### duplicated: 既存Issueと内容が被っていた。
 
