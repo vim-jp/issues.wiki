@@ -12,7 +12,7 @@ Issueを閉じる場合は必ず以下の xlose/* なラベルをセットして
 ### fixed: 修正された。
 
 -   タイミング：Issueを解決するpatchがBram氏から vim_dev に投稿された。(件名：Patch X.X.XXX)
--   アクション：[投稿のリンク](https://lh4.googleusercontent.com/-BZn8Rej6bOw/T0XrYvpUF0I/AAAAAAAABMM/BpO7wtKMb5M/s861/vim_dev_link.png)を Issueのコメントに貼りつけて「Close & comment」押下。<br />
+-   アクション：[投稿のリンク](https://f.cloud.github.com/assets/840186/1100454/1def621e-175d-11e3-8e07-a83d1667d4bf.png)を Issueのコメントに貼りつけて「Close & comment」押下。<br />
         (コメント例)
 
         Patch 7.3.456 で修正されました。
