@@ -11,8 +11,9 @@ Issueを閉じる場合は必ず以下の xlose/* なラベルをセットして
 
 ### fixed: 修正された。
 
--   タイミング：Issueを解決するpatchがBram氏から vim_dev に投稿された。(件名：Patch X.X.XXX)
--   アクション：[投稿のリンク](https://lh5.googleusercontent.com/-Wn74YH14DLk/VCdpEe3NYWI/AAAAAAAAGvg/tCmXNmGu8Dg/w717-h290-no/patch_link.png)を Issueのコメントに貼りつけて「Close & comment」押下。<br />
+-   タイミング：Issueを解決するpatchがBram氏から vim_dev に投稿された。(件名：Patch X.X.XXX)<br />
+    あるいはランタイムファイルの修正がコミットされた。
+-   アクション：[投稿のリンク](https://lh5.googleusercontent.com/-Wn74YH14DLk/VCdpEe3NYWI/AAAAAAAAGvg/tCmXNmGu8Dg/w717-h290-no/patch_link.png)または該当するコミットのリンクを Issueのコメントに貼りつけて「Close & comment」押下。<br />
         (コメント例)
 
         Patch 7.3.456 で修正されました。
@@ -20,7 +21,7 @@ Issueを閉じる場合は必ず以下の xlose/* なラベルをセットして
 
 ### todolisted: todoリストに入った。
 
--   タイミング：最新ソース(hg pull --update)のtodoリスト(runtime/doc/todo.txt)に項目が追加された。
+-   タイミング：最新ソース(git pull)のtodoリスト(runtime/doc/todo.txt)に項目が追加された。
 -   アクション：該当部分のテキストを Issueのコメントに貼りつけて「Close & comment」押下。<br>
         (コメント例)
 
@@ -45,10 +46,10 @@ Issueを閉じる場合は必ず以下の xlose/* なラベルをセットして
 
         自分の勘違いでした。すいません。
 
-### pluginproblem: Vim本体ではなくplugin(Vim script)側の問題だった。
+### 3rdpartyproblem: Vim本体ではなく外部のpluginや他のソフトの問題だった。
 
-- タイミング：plugin側の問題だと気付いた時。
-- アクション：plugin名を Issueのコメントに書いて「Close & comment」押下。※Issue登録者クローズ可<br>
+- タイミング：plugin等の問題だと気付いた時。
+- アクション：plugin名等を Issueのコメントに書いて「Close & comment」押下。※Issue登録者クローズ可<br>
         (コメント例)
 
         Neoなんちゃらの不具合でした。失礼しました。
@@ -78,4 +79,5 @@ Issueを閉じる場合は必ず以下の xlose/* なラベルをセットして
 - アクション：にっちもさっちもな理由を Issueのコメントに書いて「Close & comment」押下。
 
 <br>
+
 ### 最後にIssueのLebelsの該当のラベルにチェックを入れて完了です。
